@@ -1,0 +1,16 @@
+name: auction-catalogues
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - requests
+  - beautifulsoup4
+  - pandas
+  - numpy
+  - scipy
+  - networkx
+  - ruptures
+  - matplotlib
+  - jupyter
+  - ipykernel
